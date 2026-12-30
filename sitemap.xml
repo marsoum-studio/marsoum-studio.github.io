@@ -8,6 +8,26 @@
   <url>
     <loc>https://marsoum-studio.github.io/service.html</loc>
     <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://marsoum-studio.github.io/taklifat-shaqqa-100m.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marsoum-studio.github.io/hasr-kammiyat.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marsoum-studio.github.io/jadwal-masahat-shaqqa.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marsoum-studio.github.io/ard-sier-tash-tib.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
